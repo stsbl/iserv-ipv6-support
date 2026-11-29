@@ -1,10 +1,10 @@
-stsbl-iserv-ipv6-support (26.11.29.1) UNRELEASED; urgency=medium
+stsbl-iserv-ipv6-support (26.11.29.1) unstable; urgency=medium
 
   * Exclude dated BIND backups from zone regeneration.
   * Update portal LAN consumers and reload affected daemons through hooks.
   * Serialize LAN/DNS updates and defer host-derived DHCPv6 restarts.
 
- -- Stadtteilschule Blankenese <repository@stsbl.de>  Wed, 28 Oct 2026 12:00:00 +0100
+ -- Felix Jacobi <Felix@jacobi-hamburg.net>  Sun, 29 Nov 2026 13:48:12 +0100
 
 stsbl-iserv-ipv6-support (26.08.26.1) stable; urgency=medium
 
