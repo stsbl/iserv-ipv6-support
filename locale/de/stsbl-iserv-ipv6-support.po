@@ -42,6 +42,16 @@ msgstr "Internetzugang beantragt"
 msgid "Network"
 msgstr "Netzwerk"
 
+#: config/11ipv6-support
+msgid ""
+"Publish the current addresses as ipv4.<domain> and ipv6.<domain> using "
+"Regdns. Disable this if protocol DNS records should not be managed by this "
+"server."
+msgstr ""
+"Die aktuellen Adressen über Regdns unter ipv4.<domain> und ipv6.<domain> "
+"veröffentlichen. Deaktivieren Sie diese Option, wenn dieser Server diese DNS-"
+"Einträge nicht verwalten soll."
+
 #: modules/Stsbl/IPv6Bundle/Resources/views/device_request_homepage.html.twig.php
 msgid "Reload start page to request internet access"
 msgstr "Startseite neuladen um Internetzugang zu beantragen"
@@ -72,6 +82,10 @@ msgid ""
 msgstr ""
 "Regdns-Konfiguration zum Einschließen der akutellen IPv6-Adressen "
 "automatisch aktualisieren"
+
+#: config/11ipv6-support
+msgid "Update protocol DNS records automatically"
+msgstr "Protokollspezifische DNS-Einträge automatisch aktualisieren"
 
 #: modules/Stsbl/IPv6Bundle/Resources/views/device_request_homepage.html.twig.php
 msgid ""

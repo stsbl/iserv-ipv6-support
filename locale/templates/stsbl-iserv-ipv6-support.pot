@@ -32,6 +32,13 @@ msgstr ""
 msgid "Network"
 msgstr ""
 
+#: config/11ipv6-support
+msgid ""
+"Publish the current addresses as ipv4.<domain> and ipv6.<domain> using "
+"Regdns. Disable this if protocol DNS records should not be managed by this "
+"server."
+msgstr ""
+
 #: modules/Stsbl/IPv6Bundle/Resources/views/device_request_homepage.html.twig.php
 msgid "Reload start page to request internet access"
 msgstr ""
@@ -54,6 +61,10 @@ msgstr ""
 #: config/11ipv6-support
 msgid ""
 "Update Regdns configuration automatically to include current IPv6 addresses"
+msgstr ""
+
+#: config/11ipv6-support
+msgid "Update protocol DNS records automatically"
 msgstr ""
 
 #: modules/Stsbl/IPv6Bundle/Resources/views/device_request_homepage.html.twig.php

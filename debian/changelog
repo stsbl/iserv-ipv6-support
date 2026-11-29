@@ -1,5 +1,6 @@
 stsbl-iserv-ipv6-support (26.11.29.2) UNRELEASED; urgency=medium
 
+  * Add German translations for the new DNS configuration setting.
   * Honor UpdateProtocolDNS for protocol DNS hooks and checks; enabled by default.
   * Skip empty ULA definitions when generating network interface stanzas.
 
