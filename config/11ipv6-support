@@ -11,3 +11,11 @@ description     If enabled a cron job will update the iservcfg option Local IP r
 group           Network
 type            bool
 default         true
+
+UpdateProtocolDNS:
+name            Update protocol DNS records automatically
+description     Publish the current addresses as ipv4.<domain> and ipv6.<domain> using Regdns. Disable this if protocol DNS records should not be managed by this server.
+group           Network
+type            bool
+default         true
+

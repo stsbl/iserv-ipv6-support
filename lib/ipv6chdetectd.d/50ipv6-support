@@ -78,5 +78,8 @@ fi
 if iservpkginstalled iserv-regdns; then
   lan_watch @regdns restart /var/lib/iserv/config-file/config.json
   ipv6_action @regdns regdns
-  ipv6_always @protocol-dns chkdnspsr -r
+  . /usr/lib/iserv/cfg
+  if [ "$UpdateProtocolDNS" = 1 ]; then
+    ipv6_always @protocol-dns chkdnspsr -r
+  fi
 fi

@@ -6,7 +6,7 @@ use File::Path qw(make_path);
 my $dir=tempdir(CLEANUP=>1);
 make_path("$dir/bin");
 sub write_file { my ($name,$text)=@_; open my $fh,'>',$name or die $!; print $fh $text; close $fh; }
-write_file("$dir/cfg", "Domain=example.test\nExternalIPs=(1.2.3.4)\nUpdateIPv6Regdns=1\n");
+write_file("$dir/cfg", "Domain=example.test\nExternalIPs=(1.2.3.4)\nUpdateIPv6Regdns=1\nUpdateProtocolDNS=1\n");
 write_file("$dir/bin/netquery6", "#!/bin/sh\nexit 0\n");
 write_file("$dir/bin/ipv6_defif", "#!/bin/sh\necho eth0\n");
 write_file("$dir/bin/dig", "#!/bin/sh\ncase \"\$*\" in *AAAA*) echo 2001:db8::1;; *) echo 1.2.3.4;; esac\n");

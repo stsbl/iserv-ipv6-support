@@ -31,7 +31,9 @@ for my $file (glob "/var/lib/iserv/ipv6-support/ula/*.uln")
 
   my $handle = path $file;
   my @lines = $handle->lines_utf8;
-  my $prefix = ((shift @lines) =~ s/::$//gr);
+  my $prefix = shift @lines;
+  next if !defined $prefix || $prefix !~ /\S/;
+  $prefix =~ s/::$//;
   print "auto $nic\n";
   print "iface $nic inet6 static\n";
   print "	address " . join_prefix_and_suffix($prefix, 64, $link_local_ips->{$nic}, 64)  . "/64\n";
